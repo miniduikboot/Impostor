@@ -64,6 +64,14 @@ The Debug configuration is used to enable the game recorder. This is mostly usef
 | **GameRecorderEnabled** | `false` | Enables the Game Recorder.                   |
 | **GameRecorderPath**    | _empty_ | Path where the recorded games will be saved. |
 
+### Localization
+
+Impostor supports translating the various pieces of text shown to the user. If you want to customize this text, you can do so in an override file: put a file in localization/*plugin_name*/*language_code*.json and change your keys there. To get a head start, enable GenerateOverrideFiles to get a set of files that are ready to be edited. Note that override files are only loaded at startup
+
+| Key                       | Default | Value                                                                 |
+|---------------------------|---------|-----------------------------------------------------------------------|
+| **GenerateOverrideFiles** | `false` | Creates files that can be edited to change the text shown to players. |
+
 ### Serilog (Logging)
 
 Impostor's log framework, Serilog, can be configured in the config file. You can change its default log level and you can add additional sinks.
