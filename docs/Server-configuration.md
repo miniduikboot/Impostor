@@ -25,7 +25,7 @@ Impostor has an Http Server that is used by recent versions of Among Us to conne
 
 Impostor has an Anticheat that makes it possible to kick cheaters from games automatically. Note that the anticheat is tuned on the vanilla version of the game, so client-side modifications could trigger the Anticheat if you're playing with them.
 
-| Key                           | Default       | Value                                                                                                                                                                                                               |
+| Key                           | Default       | Description                                                                                                                                                                                                         |
 |-------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Enabled**                   | `true`        | Whether the anticheat should be enabled.                                                                                                                                                                            |
 | **BanIpFromGame**             | `true`        | When anticheat is enabled and a player is caught hacking, they will be kicked from the server. If this value is set to `true`, the player will be banned instead and will not be able to rejoin that specific game. |
@@ -40,7 +40,7 @@ Impostor has an Anticheat that makes it possible to kick cheaters from games aut
 | **EnableOwnershipChecks**     | `true`        | Enables checks that check if players are allowed to perform a certain action on themself or another player.                                                                                                         |
 | **EnableRoleChecks**          | `true`        | Enables checks that check if players have the correct role when performing certain role abilities like venting or murdering.                                                                                        |
 | **EnableTargetChecks**        | `true`        | Enables checks that check if certain packets to everyone that should only have been sent to certain players or vice versa. This includes sending votes or network objects.                                          |
-| **EnableIdentifierChecks**    | `true`        | Enables checks that verify if the friendcode and puid a host claims for a player in their PlayerInfo match the ones known for that player.                                                                         |
+| **EnableIdentifierChecks**    | `true`        | Enables checks that verify if the friendcode and puid a host claims for a player in their PlayerInfo match the ones known for that player.                                                                          |
 | **ForbidProtocolExtensions**  | `true`        | If disabled allows players to send network packets that go beyond the network packets sent by the vanilla game. This is necessary for most mods that need all players to install it.                                |
 | **EnablePacketSizeChecks**    | `true`        | Enables checks that verify if network messages exceed the maximum allowed size.                                                                                                                                     |
 | **PacketSizeLimit**           | `1203`        | The maximum allowed size (in bytes) for a network message. The official servers of Among Us requires that a Hazel packet is < 1204 bytes, excluding headers.                                                        |
@@ -49,7 +49,7 @@ Impostor has an Anticheat that makes it possible to kick cheaters from games aut
 
 Impostor has some compatibility options which allow some extra flexibility but may not work properly. Enabling any of these options is not recommended. When contacting support, please mention which of these options are enabled.
 
-| Key                         | Default | Value                                                                                                                                                                                                                                                            |
+| Key                         | Default | Description                                                                                                                                                                                                                                                      |
 |-----------------------------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **AllowFutureGameVersions** | `false` | Warning: Setting this option to `true` is unsupported and may cause issues when large updates to Among Us are released, but can be useful when a small patch is released. Allows future versions of Among Us to join your server.                                |
 | **AllowHostAuthority**      | `false` | Certain Among Us mods allow disabling some server-authoritative features, which also changes some code paths in the client. These code paths have not undergone as much testing and contain bugs, which can't be fixed from the Impostor side. Use with caution. |
@@ -59,8 +59,8 @@ Impostor has some compatibility options which allow some extra flexibility but m
 
 The Debug configuration is used to enable the game recorder. This is mostly useful when developing Impostor.
 
-| Key                     | Default | Value                                        |
-| ----------------------- | ------- | -------------------------------------------- |
+| Key                     | Default | Description                                  |
+|-------------------------|---------|----------------------------------------------|
 | **GameRecorderEnabled** | `false` | Enables the Game Recorder.                   |
 | **GameRecorderPath**    | _empty_ | Path where the recorded games will be saved. |
 
@@ -76,8 +76,8 @@ Impostor supports translating the various pieces of text shown to the user. If y
 
 Impostor's log framework, Serilog, can be configured in the config file. You can change its default log level and you can add additional sinks.
 
-| Key              | Default       | Value                                                                                                                                                                                                                          |
-| ---------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Key              | Default       | Description                                                                                                                                                                                                                    |
+|------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **MinimumLevel** | `Information` | Minimum log level for a message to be printed. If a log entry is as severe or more severe than this level, it will be printed. From most severe to least severe: `Fatal`,`Error`, `Warning`, `Information`, `Debug`, `Verbose` |
 | **Using**        | `[]`          | List of additional Serilog Sinks assemblies to load.                                                                                                                                                                           |
 | **WriteTo**      | `[]`          | Additional logging sinks. See the Serilog documentation or the example in this section. Serilog                                                                                                                                |
